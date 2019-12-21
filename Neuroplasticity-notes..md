@@ -1,0 +1,9 @@
+Need to be created nested pages for each website. And later need to be created som summary from all these websites.
+
+Available pages:
+- [ ] https://en.wikipedia.org/wiki/Neuroplasticity
+- [ ] https://brainworksneurotherapy.com/what-neuroplasticity
+- [ ] https://www.youtube.com/watch?v=ELpfYCZa87g
+- [ ] https://www.britannica.com/science/neuroplasticity
+- [ ] https://www.medicinenet.com/script/main/art.asp?articlekey=40362
+- [ ] https://www.sciencedirect.com/topics/neuroscience/neuroplasticity
