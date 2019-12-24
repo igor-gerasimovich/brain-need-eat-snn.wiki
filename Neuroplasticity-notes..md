@@ -9,7 +9,7 @@ Available pages:
   - [ ] https://en.wikipedia.org/wiki/Synaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Nonsynaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Long-term_potentiation
-  - [ ] long-term depression (LTD)
+  - [ ] https://en.wikipedia.org/wiki/Long-term_depression
 
 - [ ] https://en.wikipedia.org/wiki/Hebbian_theory
 - [ ] https://en.wikipedia.org/wiki/Axon_terminal
