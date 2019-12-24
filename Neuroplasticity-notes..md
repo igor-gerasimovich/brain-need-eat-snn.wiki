@@ -1,8 +1,8 @@
 Need to be created nested pages for each website. And later need to be created som summary from all these websites.
 
 Available pages:
-- [x] https://en.wikipedia.org/wiki/Neuroplasticity
-  - [ ] https://en.wikipedia.org/wiki/Activity-dependent_plasticity
+- [x] [WIKIPEDIA Neuroplasticity](https://github.com/Mgorunuch/brain-need-eat-snn/wiki/WIKIPEDIA-Neuroplasticity)
+  - [x] https://en.wikipedia.org/wiki/Activity-dependent_plasticity
     - [ ] https://en.wikipedia.org/wiki/Gene_expression
     - [ ] https://en.wikipedia.org/wiki/Signaling_cascade
     - [ ] Cell adhesion molecules (CAMs)
