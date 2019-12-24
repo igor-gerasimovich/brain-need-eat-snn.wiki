@@ -32,3 +32,5 @@
 
 > In essence, it is the brain's ability to retain and develop memories based on activity-driven changes of synaptic strength that allow stronger learning of information. It is thought to be the growing and adapting quality of dendritic spines that provide the basis for synaptic plasticity connected to learning and memory.
 > - dendritic spines allow to create new connections. Maybe real neuroplasticity in generation new connections between neurons.
+
+> These include LTP, long-term depression (LTD), synaptic elimination, neurogenesis, and synaptogenesis.
