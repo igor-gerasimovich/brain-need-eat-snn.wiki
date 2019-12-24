@@ -2,6 +2,7 @@ Need to be created nested pages for each website. And later need to be created s
 
 Available pages:
 - [ ] https://en.wikipedia.org/wiki/Neuroplasticity
+  - [ ] https://en.wikipedia.org/wiki/Activity-dependent_plasticity
 - [ ] https://brainworksneurotherapy.com/what-neuroplasticity
 - [ ] https://www.youtube.com/watch?v=ELpfYCZa87g
 - [ ] https://www.britannica.com/science/neuroplasticity
