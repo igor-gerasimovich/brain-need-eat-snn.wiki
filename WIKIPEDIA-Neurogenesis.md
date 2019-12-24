@@ -1,0 +1,1 @@
+> ? However, the degree of rewiring induced by the integration of new neurons in the established circuits is not known, and such rewiring may well be functionally redundant. [1](https://en.wikipedia.org/wiki/Neuroplasticity)
