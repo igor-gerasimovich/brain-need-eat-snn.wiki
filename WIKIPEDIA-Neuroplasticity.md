@@ -23,3 +23,5 @@
 > This component of the neuron contains a variety of chemical messengers and proteins that allow for the transmission of information. It is the variety of proteins and the effect of the signal that fundamentally leads to the plasticity feature.
 
 > The increased activity and coordination between pre- and post-synaptic receptors leads to more permanent changes and therefore result in plasticity.
+
+> Any alteration to the receptors leads to changed concentrations of calcium in the affected cells and can ultimately influence dendritic and axonal branching
