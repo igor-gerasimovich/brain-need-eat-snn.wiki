@@ -16,6 +16,10 @@
 
 
 ### Activity-dependent plasticity [1](https://en.wikipedia.org/wiki/Activity-dependent_plasticity)
+> !! Hebb's postulate addresses this fact by stating that synaptic terminals are strengthened by correlated activity and will therefore sprout new branches
+
 > This plasticity occurs as a result of changes in gene expression which are triggered by signaling cascades that are activated by various signaling molecules (e.g., calcium, dopamine, and glutamate, among many others) during increased neuronal activity.
 
 > This component of the neuron contains a variety of chemical messengers and proteins that allow for the transmission of information. It is the variety of proteins and the effect of the signal that fundamentally leads to the plasticity feature.
+
+> The increased activity and coordination between pre- and post-synaptic receptors leads to more permanent changes and therefore result in plasticity.
