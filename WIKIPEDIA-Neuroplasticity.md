@@ -25,3 +25,5 @@
 > The increased activity and coordination between pre- and post-synaptic receptors leads to more permanent changes and therefore result in plasticity.
 
 > Any alteration to the receptors leads to changed concentrations of calcium in the affected cells and can ultimately influence dendritic and axonal branching
+
+> Cell adhesion molecules (CAMs) are also important in plasticity as they help coordinate the signaling across the synapse. More specifically, integrins, which are receptors for extracellular matrix proteins and involved with CAMs, are explicitly incorporated in synapse maturation and memory formation. They play a crucial role in the feedback regulation of excitatory synaptic strength, or long-term potentiation (LTP), and help to control synaptic strength by regulating AMPA receptors, which result in quick, short synaptic currents.[17] But, it is the metabotropic glutamate receptor 1 (mGlu1) that has been discovered to be required for activity-dependent synaptic plasticity in associative learning.[
