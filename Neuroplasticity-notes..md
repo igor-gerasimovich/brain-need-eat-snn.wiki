@@ -12,6 +12,8 @@ Available pages:
   - [ ] https://en.wikipedia.org/wiki/Long-term_depression
   - [ ] https://en.wikipedia.org/wiki/Synaptogenesis
   - [ ] synaptic elimination
+  - [ ] https://en.wikipedia.org/wiki/Brain-derived_neurotrophic_factor
+  - [ ] low-frequency stimulation
 
 - [ ] https://en.wikipedia.org/wiki/Hebbian_theory
 - [ ] https://en.wikipedia.org/wiki/Axon_terminal
