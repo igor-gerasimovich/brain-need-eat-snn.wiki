@@ -6,13 +6,16 @@
 
 > Neuroplasticity can be observed at multiple scales, from microscopic changes in individual neurons to larger-scale changes such as cortical remapping
 
-> **??** At the single cell level, synaptic plasticity refers to changes in the connections between neurons, whereas non-synaptic plasticity refers to changes in their intrinsic excitability.
+> **??** At the single-cell level, synaptic plasticity refers to changes in the connections between neurons, whereas non-synaptic plasticity refers to changes in their intrinsic excitability.
 
 > Correspondingly, two types of neuroplasticity are often discussed: structural neuroplasticity and functional neuroplasticity.
 > - Structural plasticity is often understood as the brain's ability to change its neuronal connections.
-> - Functional plasticity (also known as synaptic plasticity) refers to brain's ability to alter and adapt the communication between neurons. Studies have shown that different life experience such as juggling, video-game playing, or musical training is associated with functional plasticity.
+> - Functional plasticity (also known as synaptic plasticity) refers to the brain's ability to alter and adapt the communication between neurons. Studies have shown that different life experience such as juggling, video-game playing, or musical training is associated with functional plasticity.
 
 > brain activity associated with a given function can be transferred to a different location
 
 
 ### Activity-dependent plasticity [1](https://en.wikipedia.org/wiki/Activity-dependent_plasticity)
+> This plasticity occurs as a result of changes in gene expression which are triggered by signaling cascades that are activated by various signaling molecules (e.g., calcium, dopamine, and glutamate, among many others) during increased neuronal activity.
+
+> This component of the neuron contains a variety of chemical messengers and proteins that allow for the transmission of information. It is the variety of proteins and the effect of the signal that fundamentally leads to the plasticity feature.
