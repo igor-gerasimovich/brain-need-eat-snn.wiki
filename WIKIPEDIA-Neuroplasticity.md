@@ -34,3 +34,5 @@
 > - dendritic spines allow to create new connections. Maybe real neuroplasticity in generation new connections between neurons.
 
 > These include LTP, long-term depression (LTD), synaptic elimination, neurogenesis, and synaptogenesis.
+
+> The mechanisms of activity-dependent plasticity result in membrane depolarization and calcium influx, which in turn trigger cellular changes that affect synaptic connections and gene transcription
