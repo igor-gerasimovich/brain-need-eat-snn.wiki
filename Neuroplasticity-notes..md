@@ -6,6 +6,7 @@ Available pages:
   - [ ] https://en.wikipedia.org/wiki/Synaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Nonsynaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Long-term_potentiation
+  - [ ] long-term depression (LTD)
 
 - [ ] https://brainworksneurotherapy.com/what-neuroplasticity
 - [ ] https://www.youtube.com/watch?v=ELpfYCZa87g
