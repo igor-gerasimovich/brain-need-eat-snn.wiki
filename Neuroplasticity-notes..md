@@ -10,6 +10,8 @@ Available pages:
   - [ ] https://en.wikipedia.org/wiki/Long-term_potentiation
   - [ ] long-term depression (LTD)
 
+- [ ] https://en.wikipedia.org/wiki/Hebbian_theory
+
 - [ ] https://en.wikipedia.org/wiki/Neurogenesis
 
 - [ ] https://brainworksneurotherapy.com/what-neuroplasticity
