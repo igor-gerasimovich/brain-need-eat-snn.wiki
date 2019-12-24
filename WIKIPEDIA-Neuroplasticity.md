@@ -1,3 +1,5 @@
+> !The adult brain is not entirely "hard-wired" with fixed neuronal circuits.
+
 > synapses may strengthen or weaken over time
 
 > developing brain exhibits a higher degree of plasticity than the adult brain
