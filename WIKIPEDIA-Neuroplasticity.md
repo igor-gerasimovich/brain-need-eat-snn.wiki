@@ -26,4 +26,9 @@
 
 > Any alteration to the receptors leads to changed concentrations of calcium in the affected cells and can ultimately influence dendritic and axonal branching
 
-> Cell adhesion molecules (CAMs) are also important in plasticity as they help coordinate the signaling across the synapse. More specifically, integrins, which are receptors for extracellular matrix proteins and involved with CAMs, are explicitly incorporated in synapse maturation and memory formation. They play a crucial role in the feedback regulation of excitatory synaptic strength, or long-term potentiation (LTP), and help to control synaptic strength by regulating AMPA receptors, which result in quick, short synaptic currents.[17] But, it is the metabotropic glutamate receptor 1 (mGlu1) that has been discovered to be required for activity-dependent synaptic plasticity in associative learning.[
+> Cell adhesion molecules (CAMs) are also important in plasticity as they help coordinate the signaling across the synapse. More specifically, integrins, which are receptors for extracellular matrix proteins and involved with CAMs, are explicitly incorporated in synapse maturation and memory formation. They play a crucial role in the feedback regulation of excitatory synaptic strength, or long-term potentiation (LTP), and help to control synaptic strength by regulating AMPA receptors, which result in quick, short synaptic currents.[17] But, it is the metabotropic glutamate receptor 1 (mGlu1) that has been discovered to be required for activity-dependent synaptic plasticity in associative learning.
+
+> Activity-dependent plasticity plays a very important role in learning and in the ability of understanding new things.
+
+> In essence, it is the brain's ability to retain and develop memories based on activity-driven changes of synaptic strength that allow stronger learning of information. It is thought to be the growing and adapting quality of dendritic spines that provide the basis for synaptic plasticity connected to learning and memory.
+> - dendritic spines allow to create new connections. Maybe real neuroplasticity in generation new connections between neurons.
