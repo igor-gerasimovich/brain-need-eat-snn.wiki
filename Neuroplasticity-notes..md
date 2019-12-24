@@ -1,7 +1,7 @@
 Need to be created nested pages for each website. And later need to be created som summary from all these websites.
 
 Available pages:
-- [*] https://en.wikipedia.org/wiki/Neuroplasticity
+- [+] https://en.wikipedia.org/wiki/Neuroplasticity
   - [ ] https://en.wikipedia.org/wiki/Activity-dependent_plasticity
   - [ ] https://en.wikipedia.org/wiki/Synaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Nonsynaptic_plasticity
