@@ -36,3 +36,5 @@
 > These include LTP, long-term depression (LTD), synaptic elimination, neurogenesis, and synaptogenesis.
 
 > The mechanisms of activity-dependent plasticity result in membrane depolarization and calcium influx, which in turn trigger cellular changes that affect synaptic connections and gene transcription
+
+> neuronal activity regulates gene expression related to dendritic branching and synapse development.
