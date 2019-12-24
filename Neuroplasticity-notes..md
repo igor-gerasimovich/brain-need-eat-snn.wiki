@@ -5,6 +5,7 @@ Available pages:
   - [ ] https://en.wikipedia.org/wiki/Activity-dependent_plasticity
     - [ ] https://en.wikipedia.org/wiki/Gene_expression
     - [ ] https://en.wikipedia.org/wiki/Signaling_cascade
+    - [ ] Cell adhesion molecules (CAMs)
   - [ ] https://en.wikipedia.org/wiki/Synaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Nonsynaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Long-term_potentiation
