@@ -38,3 +38,5 @@
 > The mechanisms of activity-dependent plasticity result in membrane depolarization and calcium influx, which in turn trigger cellular changes that affect synaptic connections and gene transcription
 
 > neuronal activity regulates gene expression related to dendritic branching and synapse development.
+
+> It is known that during postnatal life a critical step to nervous system development is synapse elimination.
