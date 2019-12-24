@@ -1,4 +1,4 @@
-> !The adult brain is not entirely "hard-wired" with fixed neuronal circuits.
+> !! The adult brain is not entirely "hard-wired" with fixed neuronal circuits.
 
 > synapses may strengthen or weaken over time
 
@@ -11,4 +11,3 @@
 > Correspondingly, two types of neuroplasticity are often discussed: structural neuroplasticity and functional neuroplasticity.
 > - Structural plasticity is often understood as the brain's ability to change its neuronal connections.
 > - Functional plasticity (also known as synaptic plasticity) refers to brain's ability to alter and adapt the communication between neurons. Studies have shown that different life experience such as juggling, video-game playing, or musical training is associated with functional plasticity.
-
