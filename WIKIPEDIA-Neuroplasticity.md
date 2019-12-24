@@ -13,3 +13,6 @@
 > - Functional plasticity (also known as synaptic plasticity) refers to brain's ability to alter and adapt the communication between neurons. Studies have shown that different life experience such as juggling, video-game playing, or musical training is associated with functional plasticity.
 
 > brain activity associated with a given function can be transferred to a different location
+
+
+### Activity-dependent plasticity [1](https://en.wikipedia.org/wiki/Activity-dependent_plasticity)
