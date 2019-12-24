@@ -1,3 +1,5 @@
+[MainArticle](https://en.wikipedia.org/wiki/Neuroplasticity)
+
 > !! The adult brain is not entirely "hard-wired" with fixed neuronal circuits.
 
 > synapses may strengthen or weaken over time
