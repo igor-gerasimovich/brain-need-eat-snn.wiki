@@ -58,3 +58,8 @@
 > Synaptic plasticity in both excitatory and inhibitory synapses has been found to be dependent upon postsynaptic calcium release.
 
 > Long-lasting changes in the efficacy of synaptic connections (long-term potentiation, or LTP) between two neurons can involve the making and breaking of synaptic contacts.
+
+> two regulatory forms of plasticity, called scaling and metaplasticity, also exist to provide negative feedback.
+
+> Short-term synaptic plasticity acts on a timescale of tens of milliseconds to a few minutes unlike long-term plasticity, which lasts from minutes to hours. Short term plasticity can either strengthen or weaken a synapse.
+
