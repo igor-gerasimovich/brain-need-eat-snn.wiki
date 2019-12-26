@@ -7,7 +7,7 @@ Available pages:
     - [ ] **[L]** https://en.wikipedia.org/wiki/Signaling_cascade
     - [ ] **[L]** Cell adhesion molecules (CAMs)
   - [x] [WIKIPEDIA Synaptic plasticity](https://github.com/Mgorunuch/brain-need-eat-snn/wiki/WIKIPEDIA-Neuroplasticity#synaptic-plasticity-1)
-    - [ ] https://en.wikipedia.org/wiki/Negative_feedback
+    - [ ] [WIKIPEDIA Negative feedback](https://github.com/Mgorunuch/brain-need-eat-snn/wiki/WIKIPEDIA-Neuroplasticity#negative-feedback-1)
     - [ ] https://en.wikipedia.org/wiki/Metaplasticity
   - [ ] https://en.wikipedia.org/wiki/Nonsynaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Long-term_potentiation
