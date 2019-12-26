@@ -46,3 +46,6 @@
 > The changes in synaptic connections and strength are results from LTP and LTD and are strongly regulated by the release of brain-derived neurotrophic factor (BDNF), an activity-dependent synapse-development protein.
 
 > From experiments, it has been found that stimulation inducing LTD leads to a reduction in synaptic strength and loss of connections but, when coupled simultaneously with low-frequency stimulation, helps the restructuring of synaptic contacts. 
+
+
+### Synaptic plasticity [1](https://en.wikipedia.org/wiki/Synaptic_plasticity)
