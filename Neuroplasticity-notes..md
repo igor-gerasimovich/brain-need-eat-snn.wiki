@@ -6,7 +6,7 @@ Available pages:
     - [ ] **[L]** https://en.wikipedia.org/wiki/Gene_expression
     - [ ] **[L]** https://en.wikipedia.org/wiki/Signaling_cascade
     - [ ] **[L]** Cell adhesion molecules (CAMs)
-  - [ ] https://en.wikipedia.org/wiki/Synaptic_plasticity
+  - [ ] [WIKIPEDIA Synaptic plasticity](https://github.com/Mgorunuch/brain-need-eat-snn/wiki/WIKIPEDIA-Neuroplasticity#synaptic-plasticity-1)
   - [ ] https://en.wikipedia.org/wiki/Nonsynaptic_plasticity
   - [ ] https://en.wikipedia.org/wiki/Long-term_potentiation
   - [ ] https://en.wikipedia.org/wiki/Long-term_depression
