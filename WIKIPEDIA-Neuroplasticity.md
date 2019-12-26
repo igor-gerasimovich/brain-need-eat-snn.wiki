@@ -52,3 +52,9 @@
 > In neuroscience, synaptic plasticity is the ability of synapses to strengthen or weaken over time, in response to increases or decreases in their activity.
 
 > Plastic change often results from the alteration of the number of neurotransmitter receptors located on a synapse. (__[Igor] If we need more, we create more receptors__)
+
+> There are several underlying mechanisms that cooperate to achieve synaptic plasticity, including changes in the quantity of neurotransmitters released into a synapse and changes in how effectively cells respond to those neurotransmitters.
+
+> Synaptic plasticity in both excitatory and inhibitory synapses has been found to be dependent upon postsynaptic calcium release.
+
+> Long-lasting changes in the efficacy of synaptic connections (long-term potentiation, or LTP) between two neurons can involve the making and breaking of synaptic contacts.
