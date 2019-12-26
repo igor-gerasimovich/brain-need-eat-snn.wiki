@@ -63,3 +63,7 @@
 
 > Short-term synaptic plasticity acts on a timescale of tens of milliseconds to a few minutes unlike long-term plasticity, which lasts from minutes to hours. Short term plasticity can either strengthen or weaken a synapse.
 
+
+### Negative feedback [1](https://en.wikipedia.org/wiki/Negative_feedback)
+> Negative feedback (or balancing feedback) occurs when some function of the output of a system, process, or mechanism is fed back in a manner that tends to reduce the fluctuations in the output, whether caused by changes in the input or by other disturbances. 
+
