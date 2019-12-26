@@ -49,3 +49,6 @@
 
 
 ### Synaptic plasticity [1](https://en.wikipedia.org/wiki/Synaptic_plasticity)
+> In neuroscience, synaptic plasticity is the ability of synapses to strengthen or weaken over time, in response to increases or decreases in their activity.
+
+> Plastic change often results from the alteration of the number of neurotransmitter receptors located on a synapse. (If we need more, we create more receptors)
